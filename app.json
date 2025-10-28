@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Expo TODO (Clerk + Supabase)",
+    "slug": "expo-todo-clerk-supabase",
+    "version": "1.0.0",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "sdkVersion": "48.0.0",
+    "extra": {
+      "CLERK_FRONTEND_API": "clerk_frontend_api_here",
+      "SUPABASE_URL": "https://your-supabase-url.supabase.co",
+      "SUPABASE_ANON_KEY": "your-supabase-anon-key"
+    }
+  }
+}
